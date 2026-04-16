@@ -1,0 +1,19 @@
+body {background-color: aqua;}
+header {display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+        background-color: peru}
+.menu {list-style: none;
+       display: flex;
+       gap: 20px;
+       margin: 0;
+       padding: 0;}
+.menu-list a {text-decoration: none;
+              color: black;
+              font-weight: bold;}
+.menu-list a:hover {color: blue;}
+.bingo {font-size: 40px;
+        color: purple;
+        font-family: Arial, sans-serif;
+        margin-bottom: 10px;}
